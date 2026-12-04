@@ -23,3 +23,6 @@
 #r0 .copy{min-width:0;container-type:inline-size}
 #r0 .farm-theme-heading{font-size:clamp(18px,7.7cqi,35px)}
 #r0 .farm-theme-heading span{display:block;white-space:nowrap}
+
+/* Outreach and news */
+.navinner{overflow-x:auto;gap:18px}.navinner a{flex-shrink:0}.lecture-year{margin:35px 0}.lecture-year>h3{font:28px Georgia,serif;color:#52735c;margin:0 0 12px}.lecture-list article{display:grid;grid-template-columns:105px minmax(0,1fr);gap:20px;border-top:1px solid #dce2dc;padding:18px 0}.lecture-list time{font:17px Georgia,serif;color:#56715e;padding-top:4px}.lecture-list h3{font-size:16px;line-height:1.6;margin:0 0 5px}.lecture-list p{margin:0}.lecture-list .arrow{margin-top:4px}@media(max-width:620px){.lecture-list article{grid-template-columns:82px minmax(0,1fr);gap:12px}.lecture-list time{font-size:14px}}
