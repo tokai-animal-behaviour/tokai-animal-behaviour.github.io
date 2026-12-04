@@ -18,3 +18,8 @@
 .feature h3{font-size:clamp(12px,5.5cqi,16px)}
 .feature h3 .theme-line{display:block;white-space:nowrap;color:inherit}
 .feature h3 .theme-arrow{color:#63856d}
+
+/* Preserve meaningful line breaks in the farm animal research heading. */
+#r0 .copy{min-width:0;container-type:inline-size}
+#r0 .farm-theme-heading{font-size:clamp(18px,7.7cqi,35px)}
+#r0 .farm-theme-heading span{display:block;white-space:nowrap}
