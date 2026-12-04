@@ -12,3 +12,9 @@
 .introcols p{font-size:16px;line-height:1.9}
 .researchgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:620px){.researchgrid{grid-template-columns:1fr}.feature img{aspect-ratio:16/9}}
+
+/* Keep research titles together at meaningful phrase boundaries. */
+.feature{min-width:0;container-type:inline-size}
+.feature h3{font-size:clamp(12px,5.5cqi,16px)}
+.feature h3 .theme-line{display:block;white-space:nowrap;color:inherit}
+.feature h3 .theme-arrow{color:#63856d}
