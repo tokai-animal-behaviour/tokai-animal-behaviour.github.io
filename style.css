@@ -99,3 +99,11 @@ header nav .navinner>a small{white-space:normal;margin-top:3px}
 #main .hs-qa details{border-bottom:0;padding-block:12px}
 #main>.section:last-child,#main>.split:last-child{border-bottom:0}
 @media(max-width:620px){#main .theme-topics,#main .aw-overview-grid,#main .thesis-grid{row-gap:16px}}
+
+/* Keep every navigation link visible; wrap into balanced rows when needed. */
+header nav .navinner{width:min(1440px,98%);display:grid;grid-auto-flow:row;grid-template-columns:repeat(13,minmax(0,1fr));grid-auto-columns:auto;overflow:visible;gap:0}
+header nav .navinner>a{padding:13px 2px 10px;overflow-wrap:anywhere}
+header nav .navinner>a small{overflow-wrap:anywhere}
+@media(max-width:1280px){header nav .navinner{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(max-width:720px){header nav .navinner{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:380px){header nav .navinner{grid-template-columns:repeat(3,minmax(0,1fr))}}
