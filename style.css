@@ -85,3 +85,17 @@ header nav .navinner>a{min-width:0;text-align:center;white-space:normal;overflow
 header nav .navinner>a[href="certification.html"]{line-height:1.4}
 header nav .navinner>a small{white-space:normal;margin-top:3px}
 @media(max-width:900px){header nav .navinner{grid-auto-columns:108px;gap:0}}
+
+/* Editorial layout: rules between major sections, whitespace within lists. */
+#main .pagehead{border-bottom:0}
+#main .lecture-list article,#main .publist article{border-top:0;padding-block:13px}
+#main .lecture-list article+article,#main .publist article+article{margin-top:8px}
+#main .theme-topics article,#main .aw-overview-grid article,#main .thesis-grid article,#main .link-item{border-top:0}
+#main .theme-topics,#main .aw-overview-grid,#main .thesis-grid{row-gap:22px}
+#main .aw-items{border-top:0}
+#main .aw-item{border-bottom:0;padding-block:14px}
+#main .aw-item+.aw-item{margin-top:10px}
+#main .aw-index a{border-top:0;padding-block:12px}
+#main .hs-qa details{border-bottom:0;padding-block:12px}
+#main>.section:last-child,#main>.split:last-child{border-bottom:0}
+@media(max-width:620px){#main .theme-topics,#main .aw-overview-grid,#main .thesis-grid{row-gap:16px}}
