@@ -1,3 +1,34 @@
 {
-  "items": []
+  "items": [
+    {
+      "date": "2026-11-26",
+      "title": "ケージフリー卵の普及キャンペーン、参加飲食店が83店舗に",
+      "region": "日本",
+      "category": "企業・調達動向",
+      "animal": "採卵鶏",
+      "summary": "AWCPの発表によると、ケージフリー卵を使ったメニューを提供するキャンペーンの参加店舗は前年の25店舗から83店舗に増加し、6店舗が新たに使用を開始した。外食産業における調達方針の変化を示す事例である。",
+      "source": "AWCPジャパン",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000139666.html"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "EU一般裁判所、ケージ飼育廃止に向けた立法工程表の未更新について判決",
+      "region": "EU",
+      "category": "法制度・政策",
+      "animal": "産業動物",
+      "summary": "EU一般裁判所は事件T-151/24で、欧州委員会が市民イニシアチブEnd the Cage Ageへの対応として立法提案の新たな工程表を示さなかったことは義務の不履行に当たると判断した。判決自体がケージ飼育の禁止や廃止期限を定めたものではない。",
+      "source": "EUR-Lex（EU一般裁判所判決）",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62024TJ0151"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "蔵王ファームの採卵鶏農場がCertified Humane認証を取得",
+      "region": "日本",
+      "category": "認証制度",
+      "animal": "採卵鶏",
+      "summary": "AWCPは、宮城県の蔵王ファームが2026年10月に国際的なアニマルウェルフェア認証Certified Humaneを取得したと発表した。同団体によれば国内の採卵鶏農場として初の取得であり、国内における国際認証の導入事例として注目される。",
+      "source": "AWCPジャパン",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000139666.html"
+    }
+  ]
 }
