@@ -33,7 +33,7 @@ body{color:#183b39}
 header{background:var(--lab-ink);color:white}
 .brandbar{padding:27px 0 23px}
 .brand{width:min(100%,440px);min-width:0;gap:2px}
-.brand strong{font-family:Georgia,serif;font-size:clamp(21px,2.55vw,30px);font-weight:400;letter-spacing:0;color:white;line-height:1.3}
+.brand strong{font-family:Georgia,serif;font-size:clamp(19px,2.2vw,26px);font-weight:400;letter-spacing:0;color:white;line-height:1.3}
 .brand .university{color:#c9df58;font-size:10px;letter-spacing:.13em;margin-bottom:3px}
 .brand .jpbrand{font-size:clamp(12px,1.4vw,17px);font-weight:600;letter-spacing:.015em;color:white;margin:1px 0 0;line-height:1.5}
 .mark{color:var(--lab-accent);border-color:#6e9690}
@@ -54,4 +54,4 @@ nav a:hover{color:#426c35}
 footer{background:var(--lab-ink);color:white;border-top:5px solid var(--lab-accent)}
 .foot .eyebrow{color:var(--lab-accent)}
 .hs{background:#f4f5ec}
-@media(max-width:620px){.brandbar{padding:19px 0}.brand{width:100%}.brand strong{font-size:clamp(19px,5.8vw,27px)}.brand .jpbrand{font-size:clamp(11px,3.1vw,15px);letter-spacing:0}.brand .university{font-size:9px}.hero h1{letter-spacing:-.05em}}
+@media(max-width:620px){.brandbar{padding:19px 0}.brand{width:100%}.brand strong{font-size:clamp(17px,5vw,23px)}.brand .jpbrand{font-size:clamp(11px,3.1vw,15px);letter-spacing:0}.brand .university{font-size:9px}.hero h1{letter-spacing:-.05em}}
