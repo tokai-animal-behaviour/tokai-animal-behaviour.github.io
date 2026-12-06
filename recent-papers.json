@@ -1,3 +1,37 @@
 {
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-04",
+      "title": "Effects of in ovo apilarnil administration on early post-hatch behavioural responses and morphometric traits in broiler chickens",
+      "title_ja": "孵化前のアピラルニル投与がブロイラーの孵化直後の行動反応と形態形質に及ぼす影響",
+      "authors": "P. Tatli Seven et al.",
+      "journal": "British Poultry Science, online ahead of print",
+      "type": "原著論文",
+      "summary": "受精卵184個を無処置、生理食塩水、アピラルニル1％および3％の4区に割り付け、孵卵18日目に投与した。孵化24時間後の暗所脱出、逆さ保持時の抵抗行動、発声および体長に有意差は認められなかった。孵化前の処置と初期行動発達の関係を検討する際の参考となる。",
+      "note": "要旨に基づく。有意差がないことは同等性や長期的安全性の証明ではない。",
+      "url": "https://doi.org/10.1080/00071668.2026.2763522"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Methylome and transcriptome responses to feed stress induced by low-energy diet in liver and blood of laying hens",
+      "title_ja": "低エネルギー飼料による採卵鶏の肝臓・血液のDNAメチル化および遺伝子発現応答",
+      "authors": "Keyvan Karami et al.",
+      "journal": "Scientific Reports (2026)",
+      "type": "原著論文",
+      "summary": "通常飼料と高繊維・低エネルギー飼料を給与した採卵鶏の血液および肝臓をRNAシーケンシングとDNAメチル化解析で比較した。発現変動遺伝子は血液1705、肝臓71で、メチル化変動部位はそれぞれ11、10だった。飼料組成に対する生理的適応の評価に有用な知見である。",
+      "note": "査読済み早期公開版の要旨に基づく。行動や主観的状態の直接評価ではない。",
+      "url": "https://doi.org/10.1038/s41598-026-82646-9"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Nutritional intervention with a novel precision biotic enhances pigs’ resilience to social stress while advancing animal welfare",
+      "title_ja": "精密バイオティクスの給与による豚の社会的ストレスへの適応性とウェルフェアの改善",
+      "authors": "Chai Bin Lim et al.",
+      "journal": "Scientific Reports (2026)",
+      "type": "原著論文",
+      "summary": "離乳豚192頭を4飼料区に割り付け154日間飼育した。群再編後、添加飼料区では攻撃行動が減少し、血漿・唾液コルチゾールが低下した。増体や飼料効率にも改善が報告され、群再編に伴う社会的ストレスの緩和を検討する上で参考となる。",
+      "note": "査読済み早期公開版の要旨に基づく。飼料添加は群編成や飼育環境の改善を代替するものではない。",
+      "url": "https://doi.org/10.1038/s41598-026-83077-2"
+    }
+  ]
 }
