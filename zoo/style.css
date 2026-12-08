@@ -2,3 +2,5 @@
 @media(min-width:761px){nav .wrap{grid-template-columns:repeat(10,minmax(0,1fr))}nav a{font-size:12px}nav a small{font-size:10px}}@media(min-width:761px) and (max-width:1050px){nav .wrap{grid-template-columns:repeat(5,minmax(0,1fr))}}.panel h3{margin-bottom:6px}.panel .kicker{margin-bottom:8px}.card img{max-width:100%}
 /* Eleven main navigation items; balanced rows on compact desktops. */
 @media(min-width:1051px){nav.desktop .wrap{grid-template-columns:repeat(11,minmax(0,1fr))}}@media(min-width:761px) and (max-width:1050px){nav.desktop .wrap{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+@media(min-width:1051px){nav.desktop .wrap{grid-template-columns:repeat(12,minmax(0,1fr))}}
