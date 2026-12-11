@@ -826,6 +826,57 @@
         ]
       },
       "chart": null
+    },
+    {
+      "id": "aviary-combi-certification-2024",
+      "date": "2024",
+      "category": "飼育基準・認証",
+      "animal": "鶏",
+      "title": "米国式・欧州式エイビアリーの違い：コンビネーションシステムはケージフリーか？",
+      "status": "認証基準・業界方針の比較（2026年12月11日整理）",
+      "context": "家畜行動学・AW研修の採卵鶏の飼育方式、ケージフリー認証、育成環境と成鶏舎への適応の説明に使用。米国式・欧州式という呼称は便宜的であり、国単位の一律の分類ではない。",
+      "points": [
+        "コンビネーションシステム（combi system、convertible housing、lock-back cage）は多段構造に閉鎖用の扉を備え、開放時には床面などを利用でき、閉鎖時には鶏を設備内に収容できる。階層内部の仕切りやアクセス経路の違いも確認する。",
+        "UEPの2024年版ケージフリー基準24ページでは、導入後の訓練目的の収容を最大6週間、その後の追加収容を残りの飼育期間で最大30日間認め、日時・理由の記録を要求する。",
+        "2023年のUEPによる米国3認証の比較表では、HFAC（Certified Humane）は閉鎖を原則認めず治療上の例外があり、American Humaneは産卵率50%または導入4週間の早い方以降に継続アクセスを求め、初期の閉鎖時にも点灯開始時から6時間以上の敷料アクセスを求める。各制度の最新版は別途確認する。",
+        "英国British Lionのbarn egg認証は2019年11月1日からcombi systemを禁止。GCAWも2021年に企業のケージフリー調達方針と両立しないとの立場を公表した。ただし、これらはEU全域の法律ではない。",
+        "育成期から成鶏舎と類似した止まり木・傾斜路・立体構造を経験させることは、導入後の閉じ込めに依存しない飼育管理を考えるうえで重要。空間認知、巣箱探索、巣外卵、骨の発達、恐怖反応などが研究テーマとなる。"
+      ],
+      "slide1": "タイトル：同じ「ケージフリー」でも飼育構造は異なる。CIWFの Drawbacks of Combination ('Combi') Systems for Laying Hens の1ページ目の原写真2点（扉開放・閉鎖）を並べ、行動の自由度、敷料床へのアクセス、階層内の仕切り、閉鎖可能性を説明する。",
+      "slide2": "タイトル：ケージフリーの認証基準は同じではない。UEPの2023年オリジナル比較表の LAYER ACCESS (DOORS) 行とUEP 2024年基準p.24を使用し、British Lionの禁止方針と比較する。育成期の立体環境への適応によって成鶏舎での閉じ込めを減らすという研究上の問いにつなげる。",
+      "note": "認証・調達方針と法律を区別する。EU全域でcombi systemが一律禁止という主張は確認できていない。ワクチン接種など短時間の管理目的の保定と、日常的・長期間の収容を区別する。CIWFは動物保護団体、UEPは業界団体による資料であり、査読原著ではない。2023年の比較表はUEPによる他制度の整理なので、最新の認証判断には各団体の原基準を確認する。写真・図表の転載許諾は未確認のため、公開HPには原典のページ指定リンクのみ保存。",
+      "sources": [
+        {
+          "label": "【原写真・最優先】CIWF：Combi systems for laying hens p.1（扉開放・閉鎖の実写2点）",
+          "url": "https://www.ciwf.com/media/7430903/combi-systems-for-laying-hens-final.pdf#page=1"
+        },
+        {
+          "label": "【原表・最優先】UEP：Cage-Free Standards Comparison Chart (2023) p.1、LAYER ACCESS (DOORS) 行",
+          "url": "https://unitedegg.com/wp-content/uploads/2023/10/Cage-Free-Standards-Comparison-Chart.pdf#page=1"
+        },
+        {
+          "label": "【基準原文】UEP 2024 Cage-Free Housing Guidelines p.24、Guidelines for Litter 第1項",
+          "url": "https://uepcertified.com/wp-content/uploads/2024/10/2024-UEP-Revised-CF-Guidelines-Final.pdf#page=24"
+        },
+        {
+          "label": "【育成環境の原写真・参考文献】CIWF：Good Pullet Rearing Prevents the Need for System Doors p.1（全5ページ）",
+          "url": "https://www.ciwf.com/media/7442157/good-pullet-rearing-prevents-the-need-for-system-doors-final.pdf#page=1"
+        },
+        {
+          "label": "British Egg Industry Council：2019年のBritish Lion基準変更（業界公式発表）",
+          "url": "https://www.egginfo.co.uk/news/new-higher-welfare-standard-british-lion-barn-eggs"
+        },
+        {
+          "label": "GCAW：2021年コンビネーションシステムに関する公式見解",
+          "url": "https://gc-animalwelfare.org/2021/07/06/gcaw-position-on-combination-systems/"
+        },
+        {
+          "label": "欧州委員会：採卵鶏の飼育法制",
+          "url": "https://food.ec.europa.eu/animals/animal-welfare/eu-animal-welfare-legislation/animal-welfare-farm/laying-hens_en"
+        }
+      ],
+      "table": null,
+      "chart": null
     }
   ]
 }
