@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "eu-poultry-2026",
@@ -873,6 +873,64 @@
         {
           "label": "欧州委員会：採卵鶏の飼育法制",
           "url": "https://food.ec.europa.eu/animals/animal-welfare/eu-animal-welfare-legislation/animal-welfare-farm/laying-hens_en"
+        }
+      ],
+      "table": null,
+      "chart": null
+    },
+    {
+      "id": "efsa-calves-2023",
+      "date": "2023-03-29",
+      "category": "科学的評価",
+      "animal": "牛",
+      "title": "子牛の社会的飼育と遊び行動：EFSAの科学的勧告",
+      "status": "科学的勧告・法律ではない",
+      "context": "家畜行動学の社会行動・発達・遊び、乳牛および肉牛の育成管理。",
+      "points": [
+        "母牛との接触がない場合、生後7日未満に2〜7頭の安定した群に移すことを勧告。",
+        "早期の社会的飼育は社会行動や学習能力の発達、ストレス反応の緩和に有利と評価された。初乳管理と感染症対策も重要。",
+        "群飼育では3 m²/頭を最低限の提案とし、十分な運動性の遊びには20 m²/頭を勧告。"
+      ],
+      "slide1": "公式インフォグラフィックの Avoid individual housing と Cow-calf contact を示し、社会的経験と行動発達を説明する。",
+      "slide2": "同じ原図の Space allowance を使い、休息を可能にする空間と十分な遊びを可能にする空間の違いを説明する。",
+      "note": "20 m²は専門家知識の構造化評価に基づく推定であり、4〜20 m²の範囲には文献データが不足していた。法定最低面積ではない。原図は写真の権利表示があるためリンクのみ。",
+      "sources": [
+        {
+          "label": "EFSA Scientific Opinion, Welfare of calves, 2023, 21:e7896（本文3.16、Appendix D Table D.1）",
+          "url": "https://doi.org/10.2903/j.efsa.2023.7896"
+        },
+        {
+          "label": "【公式原図】Welfare of calves on farm, p.1。写真 Shutterstock.com、転載許諾未確認・リンクのみ",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2023-03/2023-infographic-calves.pdf#page=1"
+        }
+      ],
+      "table": null,
+      "chart": null
+    },
+    {
+      "id": "efsa-waterfowl-quail-2023",
+      "date": "2023-05-16",
+      "category": "科学的評価",
+      "animal": "その他",
+      "title": "水禽とウズラのAW：種特異的行動に応じた環境設計",
+      "status": "EFSA科学的勧告の公式解説・法律ではない",
+      "context": "家畜行動学・動物行動学の比較行動学、環境エンリッチメント。",
+      "points": [
+        "水禽には水浴びや頭部を水に浸す行動の機会、敷料床と水場周辺の排水設備を推奨。",
+        "バリケンには高所構造物も必要とされる。",
+        "ニホンウズラには砂浴び基質、営巣場所、探索・採食用の敷料、跳躍や飛翔時の負傷を防ぐ高さを推奨。"
+      ],
+      "slide1": "EFSA公式原図の Who is who? と Waterfowl を用いて、水禽の種差と水場の機能を説明する。",
+      "slide2": "同じ原図の Japanese quail を示し、砂浴び・営巣・探索・跳躍という行動要求を設備に結びつける。",
+      "note": "科学的勧告であり法的義務ではない。公式原図の写真は Shutterstock.com の権利表示があり、転載許諾未確認のためリンクのみ。",
+      "sources": [
+        {
+          "label": "EFSA公式解説（2023年5月16日）",
+          "url": "https://www.efsa.europa.eu/en/infographics/welfare-farmed-ducks-geese-and-quail"
+        },
+        {
+          "label": "【公式原図】Welfare of farmed ducks, geese and quail, p.1。写真 Shutterstock.com、転載許諾未確認",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2023-05/welfare-farmed-ducks-geese-quail-EN.pdf#page=1"
         }
       ],
       "table": null,
