@@ -1082,6 +1082,121 @@
         ]
       },
       "chart": null
+    },
+    {
+      "id": "chicken-vocal-communication",
+      "date": "2026-12-16",
+      "category": "研究・原著",
+      "animal": "鶏",
+      "title": "ニワトリの発声：声は何を伝え、何を評価できるのか",
+      "status": "査読原著に基づく整理（古典的研究〜2026年）",
+      "context": "動物行動学のコミュニケーション・社会行動・認知，家畜行動学の母子関係，AW講演の動物ベース評価に利用する。赤色野鶏の古典的分類では約24の声が記載されているが，発声は連続的に変化する場合もあり，レパートリー数は固定的ではない。",
+      "points": [
+        "Crowing：発声のタイミングは概日時計と社会的順位の双方に影響される。小群で最優位雄が夜明け前に先に鳴き，除去すると次順位の雄が先に鳴いた（Shimmura et al., 2015）。",
+        "Alarm call：上空警戒声の再生で雌は伏せる・遮蔽場所へ退避する傾向を示し，地上警戒声では直立して周囲を警戒する。捕食者が見えなくても異なる反応が生じることは機能的指示性の根拠である（Evans et al., 1993）。",
+        "Food call：雄の声の再生は雌の餌探索に関わる下方注視を誘発する（Evans & Evans, 1999）。一方，採卵鶏は餌だけでなく砂浴び基質の報酬を予期したときにも同名の声を発する（McGrath et al., 2017）。声の名称と機能を一対一で結びつけない。",
+        "Gakel call：予期した餌報酬が与えられないとき褐色系統で増加したが，白色系統では警戒様の発声が多かった（Zimmerman & Koene, 1998）。発声型・頻度のみでフラストレーションの程度を断定できない。",
+        "ヒナのdistress callは隔離・低温など複数の条件で発現する。商業ブロイラー12群の導入初期の研究ではスペクトルエントロピーから発声率を推定できたが，原因の特定には行動や飼育環境を併せて評価する必要がある（Herborn et al., 2020）。",
+        "母鶏のcluckの認識には孵化前後の経験が関与する（Fält, 1981）。基本的な発声型の発達と，声を聞き分け意味を学習する能力を区別する。"
+      ],
+      "slide1": "タイトル：ニワトリの声は何を伝えるのか。Crowing（順位・概日時計），aerial/ground alarm（上空・地上の危険），food call（餌への注意・誘引）を比較表から説明する。とくに、警戒声の再生実験で聞き手の行動が異なった点を示し，発信者の状況と受信者の反応を区別する。Collias（1987）の原論文のソナグラムを参照。",
+      "slide2": "タイトル：ニワトリの発声はAWの評価指標になるのか。Gakel call（欲求の阻害），distress call（複数の不利な状況），food call（砂浴びの期待も含む）を比較する。「発声型を識別できる」ことと「感情・AWを正確に判定できる」ことは別。年齢・時刻・系統・行動・温熱環境などを同時に考慮する。",
+      "note": "古典的な分類は赤色野鶏を基盤としており，現代の各実用品種にそのまま適用できるとは限らない。機能的指示性は人の言語と同一の意味をもつことや意図的な伝達を証明するものではない。2026年のブロイラー研究でも日齢・日内変動が強く，疾病に対する発声の識別感度は限定的だった。ソナグラム・録音の転載条件は未確認のため，原典へのリンクのみ掲載する。",
+      "sources": [
+        {
+          "label": "Collias（1987）The vocal repertoire of the Red Junglefowl. The Condor 89: 510–524（全24分類・ソナグラム）",
+          "url": "https://sora.unm.edu/sites/default/files/journals/condor/v089n03/p0510-p0524.pdf"
+        },
+        {
+          "label": "Shimmura & Yoshimura（2013）Circadian clock determines the timing of rooster crowing. Current Biology 23: R231–R233",
+          "url": "https://doi.org/10.1016/j.cub.2013.02.015"
+        },
+        {
+          "label": "Shimmura et al.（2015）The highest-ranking rooster has priority to announce the break of dawn. Scientific Reports 5: 11683",
+          "url": "https://doi.org/10.1038/srep11683"
+        },
+        {
+          "label": "Evans et al.（1993）On the meaning of alarm calls: functional reference in an avian vocal system. Animal Behaviour 46: 23–38",
+          "url": "https://doi.org/10.1006/anbe.1993.1158"
+        },
+        {
+          "label": "Evans & Evans（1999）Chicken food calls are functionally referential. Animal Behaviour 58: 307–319",
+          "url": "https://doi.org/10.1006/anbe.1999.1143"
+        },
+        {
+          "label": "McGrath et al.（2017）Hens vary their vocal repertoire and structure when anticipating different types of reward. Animal Behaviour 130: 79–96",
+          "url": "https://doi.org/10.1016/j.anbehav.2017.05.025"
+        },
+        {
+          "label": "Zimmerman & Koene（1998）The effect of frustrative nonreward on vocalisations and behaviour in the laying hen. Behavioural Processes 44: 73–79",
+          "url": "https://doi.org/10.1016/S0376-6357(98)00035-7"
+        },
+        {
+          "label": "Herborn et al.（2020）Spectral entropy of early-life distress calls as an iceberg indicator of chicken welfare. Journal of the Royal Society Interface 17: 20200086",
+          "url": "https://doi.org/10.1098/rsif.2020.0086"
+        },
+        {
+          "label": "Fält（1981）Development of responsiveness to the individual maternal clucking by domestic chicks. Behavioural Processes 6: 303–317",
+          "url": "https://doi.org/10.1016/0376-6357(81)90048-6"
+        },
+        {
+          "label": "Soster et al.（2026）AI-based monitoring of broiler vocal repertoire dynamics reveals robust developmental and diurnal patterns but limited disease sensitivity. Poultry Science 105: 106837",
+          "url": "https://doi.org/10.1016/j.psj.2026.106837"
+        }
+      ],
+      "table": {
+        "headers": [
+          "発声型",
+          "主な発声状況",
+          "研究で確認された機能・関連",
+          "解釈上の注意"
+        ],
+        "rows": [
+          [
+            "Crowing",
+            "雄：夜明け前・他雄との競争",
+            "最優位雄が先に発声する（小群）",
+            "時刻・順位・外的刺激の影響"
+          ],
+          [
+            "Aerial alarm",
+            "上空を移動する脅威",
+            "聞き手は伏せ・退避・上方注視",
+            "地上警戒声との比較が重要"
+          ],
+          [
+            "Ground alarm",
+            "地上の脅威",
+            "聞き手は直立・周囲を警戒",
+            "捕食者の不在を保証しない"
+          ],
+          [
+            "Food call",
+            "餌の発見・報酬期待",
+            "雄の声は雌の下方注視を誘発",
+            "雌では砂浴び基質の期待でも発声"
+          ],
+          [
+            "Gakel call",
+            "欲求阻害・報酬の不成立など",
+            "褐色系統の実験で発声増加",
+            "系統・文脈差；特異的指標ではない"
+          ],
+          [
+            "Distress call",
+            "ヒナ：孤立・低温・空腹等",
+            "群の福祉上の問題の警告指標候補",
+            "原因は別に検証"
+          ],
+          [
+            "Maternal cluck",
+            "母鶏：移動・集合",
+            "母鶏の声の認識に孵化前後の経験が関与",
+            "発声型の発達と受信学習を区別"
+          ]
+        ]
+      },
+      "chart": null
     }
   ]
 }
