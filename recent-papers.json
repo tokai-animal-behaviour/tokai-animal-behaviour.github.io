@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "date": "2026-12-11",
+      "title": "Auditory Environmental Enrichment and Carcass and Meat-Quality Traits in Commercial Pigs",
+      "title_ja": "商業養豚における聴覚的環境エンリッチメントと枝肉・肉質形質",
+      "authors": "Montoya-Zuluaga et al.",
+      "journal": "Animals, 16(24), 3961",
+      "type": "原著論文",
+      "summary": "豚150頭を音楽、ピンクノイズ、追加刺激なしの3条件に分け、出生から179日齢まで飼育した。刺激は1日2回、各1時間提示した。枝肉評価123頭では刺激2群の温枝肉重量は約113 kg、対照群は約105 kgであった。肉質評価18頭では多くの指標が類似していた。聴覚刺激と生産性の関係を検討する際の参考となるが、因果関係は確立されていない。",
+      "note": "各条件につき独立した豚舎は1棟のみで、処理効果と豚舎効果が交絡している。個体数を独立した処理反復とはみなせない。行動・生理的AW指標や個体別採食量は測定しておらず、AW改善や飼料効率改善の証拠ではない。",
+      "url": "https://doi.org/10.3390/ani16243961"
+    },
+    {
       "date": "2026-12-04",
       "title": "Effects of in ovo apilarnil administration on early post-hatch behavioural responses and morphometric traits in broiler chickens",
       "title_ja": "孵化前のアピラルニル投与がブロイラーの孵化直後の行動反応と形態形質に及ぼす影響",
