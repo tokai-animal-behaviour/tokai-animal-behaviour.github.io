@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "items": [
     {
       "id": "eu-poultry-2026",
@@ -1196,6 +1196,47 @@
           ]
         ]
       },
+      "chart": null
+    },
+    {
+      "id": "rooster-mirror-audience-2023",
+      "date": "2023-10-25",
+      "category": "研究・原著",
+      "animal": "鶏",
+      "title": "雄鶏は鏡像に警戒声を発するか：自己認知の検査と種特異的行動",
+      "status": "査読原著",
+      "context": "動物行動学の認知・コミュニケーション・実験方法。種に適した行動指標を選ぶ重要性を説明する。",
+      "points": [
+        "Hillemacher et al. (2023), PLOS ONE 18:e0291416。警戒声の社会的文脈を利用した鏡像実験に68羽、通常のマークテストに18羽を用いた。",
+        "主要3条件を経験した58羽では、警戒声の平均回数は単独0.29、鏡0.43、同種個体1.33（各条件最大3回）。同種個体条件は他の2条件より有意に多かった。",
+        "通常のマークテストでは自己認知を支持する結果が得られなかった。鏡像と実在個体を区別できることと、自己認知の証明は別である。"
+      ],
+      "slide1": "種特異的行動を利用した認知実験：原著Fig 3で単独・鏡・同種個体・鏡の背後に同種個体という4条件を説明。捕食者刺激への警戒声が社会的文脈で変化することを問う。",
+      "slide2": "原著Fig 4の平均値・標準偏差・個体点を提示。単独と鏡では警戒声が少なく、実在個体では多い。Fig 2のマーク写真とTable 2を参照し、通常のマークテストとの結果の違いを議論する。",
+      "note": "鏡像を異常な動きをする他個体と認識した可能性を排除できない。4条件すべてを経験したのは28羽で、主要3条件の58羽の集計と混同しない。原図は著者・原典を明記するCreative Commons Attribution Licenseで公開。今回は原図リンクのみ登録。",
+      "sources": [
+        {
+          "label": "Hillemacher et al. 2023 原著（Creative Commons Attribution License、著者・原典の明記が必要）",
+          "url": "https://doi.org/10.1371/journal.pone.0291416"
+        },
+        {
+          "label": "Fig 3. Graphical representation of the four conditions of the mirror-audience test and its outcome.（原図・CC Attribution）",
+          "url": "https://doi.org/10.1371/journal.pone.0291416.g003"
+        },
+        {
+          "label": "Fig 4. Mean numbers ± SD of elicited alarm calls in the four different conditions.（原図・CC Attribution）",
+          "url": "https://doi.org/10.1371/journal.pone.0291416.g004"
+        },
+        {
+          "label": "Fig 2. Bielefelder rooster with mark.（原写真・CC Attribution）",
+          "url": "https://doi.org/10.1371/journal.pone.0291416.g002"
+        },
+        {
+          "label": "Table 2. Individual results of all conditions in the mirror mark test.（原表・CC Attribution）",
+          "url": "https://doi.org/10.1371/journal.pone.0291416.t002"
+        }
+      ],
+      "table": null,
       "chart": null
     }
   ]
