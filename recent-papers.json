@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "date": "2026-12-18",
+      "title": "The Impact of Feed Taste Variety on the Performance of Commercial Nursery Pigs",
+      "title_ja": "飼料の味の多様性が商業農場の離乳豚の生産性に及ぼす影響",
+      "authors": "Sergio A. Guzmán-Pino et al.",
+      "journal": "Animals, 16(24), 4050",
+      "type": "原著論文",
+      "summary": "離乳豚1243頭を16ペンに収容し、うま味添加飼料を継続給与する区と、うま味・甘味・無添加を週ごとに切り替える区を比較した。各区8ペンで、6週間の平均日増体量は切替区414 g、固定区325 g、最終体重は24.9 kgと21.1 kgであった。飼料消失量に有意差はなかった。感覚刺激の多様性と生産性の関係を検討する上で参考になる。",
+      "note": "飼料の栄養組成は厳密には同一でなく、味の多様性自体の効果を分離できない。通常飼料の参考区は別室で非無作為化。給餌器共有のため飼料消失量の反復は各区4組。行動・情動の直接評価はなく、死亡・除外割合は切替区で高い傾向（p=0.082）であり、AW改善は証明されていない。",
+      "url": "https://doi.org/10.3390/ani16244050"
+    },
+    {
       "date": "2026-12-11",
       "title": "Auditory Environmental Enrichment and Carcass and Meat-Quality Traits in Commercial Pigs",
       "title_ja": "商業養豚における聴覚的環境エンリッチメントと枝肉・肉質形質",
