@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "items": [
     {
       "id": "eu-poultry-2026",
@@ -16,7 +16,7 @@
         "規則は成立後に原則直接適用。欧州議会・EU理事会の審議が必要。"
       ],
       "slide1": "EUの養鶏AW法制の転換：1999/74/EC（採卵鶏）と2007/43/EC（肉用鶏）を単一のRegulationへ統合する提案。",
-      "slide2": "飼育設備の変更にとどまらず、動物の状態の評価と輸入品への適用へ。日本の生産現場・研究への意味を考える。",
+      "slide2": "飼育設備の変更にとどまらず、動物の状態の評価と輸入品への適用へ。日本の生産現場・研究への意味を考える。 公式ファクトシートp.1の4つの政策項目と背景の規模を示す。",
       "note": "提案と成立済み法令を区別。例外・適用開始日・移行期間は規則案本文と最終成立法で確認する。",
       "sources": [
         {
@@ -26,6 +26,10 @@
         {
           "label": "欧州委員会：2026年12月9日発表",
           "url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en"
+        },
+        {
+          "label": "欧州委員会公式ファクトシート New rules for poultry in the EU, p.1（規則案の背景と4本柱、転載条件未確認）",
+          "url": "https://food.ec.europa.eu/document/download/482269d0-caa5-469e-888d-049550bf53cd_en?filename=aw_end-cage_factsheet.pdf#page=1"
         }
       ],
       "table": {
@@ -1234,6 +1238,64 @@
         {
           "label": "Table 2. Individual results of all conditions in the mirror mark test.（原表・CC Attribution）",
           "url": "https://doi.org/10.1371/journal.pone.0291416.t002"
+        }
+      ],
+      "table": null,
+      "chart": null
+    },
+    {
+      "id": "eu-pig-farrowing-impact-2026",
+      "date": "2026-12-09",
+      "category": "政策・影響評価",
+      "animal": "豚",
+      "title": "EUの分娩ストール廃止：分娩ペンの面積・一時拘束・移行費用",
+      "status": "欧州委員会影響評価・豚の法案は未提出",
+      "context": "繁殖豚のAW、自由分娩と一時拘束、政策と経済性の講演教材。",
+      "points": [
+        "分娩ペン7 m²・拘束なし、6.5 m²・最大5日拘束、6 m²・最大5日拘束の3案を比較。移行期間は3、10、15年を評価。",
+        "Table 15では15年移行の場合の総生産費増加をそれぞれ6.06%、4.83%、3.60%と推計。",
+        "2027年第2四半期に豚の規則改正提案を予定。"
+      ],
+      "slide1": "分娩ペンの面積と拘束期間を独立した設計条件として比較し、母豚の行動自由度と子豚管理を議論する。",
+      "slide2": "原表Table 15を使用し、同じ設備条件でも移行期間によって費用推計が変わることを説明。Table 16で投資・既存設備の残存価値・運営費を区別する。",
+      "note": "数値はモデル推計で実測値ではない。影響評価の選択肢であり成立法でも正式な豚の法案でもない。原表の個別転載条件は未確認のためリンクのみ。",
+      "sources": [
+        {
+          "label": "欧州委員会 SWD(2026) 1188 final, Table 15: Increase in total production costs for the ban on farrowing crates, 印刷頁47（PDF48頁）。転載条件未確認",
+          "url": "https://food.ec.europa.eu/document/download/9aa288ae-e41b-4057-83cd-c6ae6e38d872_en?filename=aw_end-cage_swd-2026-1189_1_impact-assessment_report.pdf#page=48"
+        },
+        {
+          "label": "同報告 Table 16: Additional costs for the ban on farrowing crates for pigs, 印刷頁48（PDF49頁）。転載条件未確認",
+          "url": "https://food.ec.europa.eu/document/download/9aa288ae-e41b-4057-83cd-c6ae6e38d872_en?filename=aw_end-cage_swd-2026-1189_1_impact-assessment_report.pdf#page=49"
+        },
+        {
+          "label": "欧州委員会：法制改正の進捗",
+          "url": "https://food.ec.europa.eu/animals/animal-welfare/evaluations-and-impact-assessment/revision-eu-animal-welfare-legislation_en"
+        }
+      ],
+      "table": null,
+      "chart": null
+    },
+    {
+      "id": "uk-awc-noncage-hens-2026",
+      "date": "2026-10-23",
+      "category": "科学的評価",
+      "animal": "鶏",
+      "title": "英国AWC：非ケージ飼育への移行と育成期の行動経験",
+      "status": "独立専門委員会の科学的助言",
+      "context": "採卵鶏の育成環境、エイビアリーへの適応、動物ベース評価の教材。",
+      "points": [
+        "英国AWCは平飼い・放牧を含む非ケージ方式への移行時の福祉と育成鶏の管理を検討した。",
+        "砂浴び、止まり木、営巣への動機づけを踏まえ、設備へのアクセスと実際の行動を評価する必要がある。",
+        "初期経験と有害なつつき行動の関係を整理し、暗い育雛場所を提供するdark brooderの研究を紹介。"
+      ],
+      "slide1": "ケージフリー化とAW改善は同義ではない。行動要求、羽毛状態、傷害などのアウトカムを組み合わせて評価する。",
+      "slide2": "育成期から成鶏期へ：dark brooderを例に初期経験と後の行動を議論し、立体環境への適応研究につなげる。",
+      "note": "専門委員会の文献・関係者情報に基づく助言であり単一の実験結果ではない。原資料の段落55–88を参照。適切な原図表の有無は未確認のため作図なし。転載条件未確認。",
+      "sources": [
+        {
+          "label": "AWC Opinion on the welfare of laying hens in non-cage production systems, 段落55–88（HTML、転載条件未確認）",
+          "url": "https://www.gov.uk/government/publications/opinion-on-the-welfare-of-laying-hens-in-non-cage-production-systems/opinion-on-the-welfare-of-laying-hens-in-non-cage-production-systems"
         }
       ],
       "table": null,
